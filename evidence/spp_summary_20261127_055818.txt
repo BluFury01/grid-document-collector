@@ -1,0 +1,221 @@
+SPP DISCOVERY SUMMARY
+==================================================
+
+Total documents: 1484
+Unique URLs: 1484
+Duplicate URLs: 0
+
+DOCUMENTS BY SOURCE FOLDER
+--------------------------------------------------
+10 Year ATRR Forecast (20203): 2
+2024 RTWG Minutes (434470): 1
+2025 (457717): 1
+2025 MOPC Materials (485095): 14
+2025 RTWG Minutes (500913): 11
+2025 SPC Meeting Materials and Minutes (485086): 10
+2026 (570516): 46
+2026 (528693): 1
+2026 Engineering Planning Summit (607377): 5
+2026 Materials (532303): 12
+2026 RTWG Minutes (574375): 9
+2026 SPC Materials and Minutes (532308): 9
+2027 (603221): 1
+Action Items (20345): 1
+Annual VRL Analysis Reports (119168): 4
+Archive (520113): 7
+BOD Meeting Materials (18449): 22
+CARE Team Governing Documents (552360): 2
+CARE Team Meeting Materials (552361): 30
+CAWG Documents (20624): 30
+CAWG Minutes (20417): 29
+CAWG Order 1920 Subgroup (531312): 12
+CGC Governing Documents (19983): 1
+CGC Meeting Materials (18431): 20
+CHILLS (540504): 2
+Closed Initiatives (312260): 1
+Closed Revision Requests (21068): 59
+Conventional Resource Accreditation (188162): 7
+CPP Education (516669): 15
+CPPTF Meeting Materials (297513): 56
+CPWG Documents (20416): 1
+CPWG Meeting Materials (20414): 11
+CPWG Meeting Minutes (20415): 11
+Demand Response (527514): 1
+Educational Items (513034): 3
+Effective Load Carrying Capability (208065): 5
+ESWG Governing Documents (20033): 1
+ESWG Meeting Materials (19028): 15
+ESWG Minutes (20236): 16
+ESWG Reference Documents (19027): 11
+FC Meeting Materials (18473): 23
+General Information (20622): 2
+GIAG Meeting Materials (258737): 48
+Governance and Administration (171744) (171744): 3
+Governance and Administration (18274) (18274): 2
+Governance and Administration (255239) (255239): 3
+GTAG Governing Documents (534812): 1
+GTAG Meeting Materials (534811): 10
+GTAG Meeting Minutes (577130): 10
+High IBR Penetration Impact Focus Group (556943): 8
+HILL-HILLGA (540500): 10
+Integrated Transmission Planning (20090): 4
+ITP Archive (295961): 8
+ITP Postings (31491): 125
+Joint Stakeholder Briefing Materials (203597): 9
+Large Load Integration (527513): 2
+LOLE Reports (586716): 2
+LOLE Scopes (586715): 1
+LOLE Study Supplemental Data Requests (604228): 2
+Meeting Materials (18455): 4
+Minutes & Materials (20900): 10
+Minutes & Materials (20623): 37
+MOPC Reference Documents (20102): 1
+MWG Governing Documents (20084): 1
+MWG Meeting Materials (18437): 23
+MWG Minutes (20605): 24
+MWG Reference Materials (20083): 1
+Open Revision Requests (21069): 127
+Other Studies and Analysis (586719): 2
+Outage Data Submissions (456801): 4
+PCWG Documents (19684): 1
+PCWG Governing Documents (20034): 1
+PCWG Meeting Materials (19858): 26
+PCWG Meeting Minutes (20234): 25
+PCWG Resource Documents (19683): 6
+Planning Summits (203134): 1
+Post Season Analysis Reports (159643): 2
+PRC-006-3- West (576185): 1
+Price Adaptive Load (540506): 4
+PRM Recommendations (586718): 3
+REAL Team Governing Documents (367649): 1
+REAL Team Meeting Materials (367650): 30
+REAL Team Reference Materials (367651): 1
+Reports (528789): 5
+Reports (376267): 1
+Resource Adequacy Reports (159640): 3
+Resource Adequacy Toolbox (515873): 6
+Resource Adequacy Workbook (86113): 1
+Revision Requests (21033): 3
+Roadmap Initiative Forms (206881): 2
+RR Forms (20980): 3
+RRR for Billing Documents (18251): 78
+RSC Request for Proposal (RFP) (557851): 1
+RTWG Governing Documents (19973): 1
+RTWG Meeting Materials (18445): 25
+SAWG Governing Documents (76415): 1
+SAWG Meeting Materials (76416): 22
+SAWG Minutes (461529): 22
+Scopes (528788): 2
+Shreveport-Area Load Shed Event 2025 (540989): 1
+SIR048 (219040): 1
+SIR052 (232409): 1
+SIR053 (232560): 1
+SIR073 (262670): 3
+SIR193 ESR E4 (291731): 1
+SIR405 (338082): 1
+SIR405.2 (612078): 1
+SIR701 (505522): 2
+SIR709 (459527): 1
+SIR723 (503594): 1
+SIR725 (503650): 1
+SIR732 (496243): 1
+SIR733 (496250): 1
+SIR734 (519243): 1
+SIR735 (496254): 1
+SIR736 (496252): 1
+SIR737 (496502): 1
+SIR738 (497896): 1
+SIR740 (501673): 1
+SIR741 (501368): 1
+SIR748 (508528): 1
+SIR750 (509959): 1
+SIR751 (510718): 1
+SIR753 (515797): 1
+SIR754 (511822): 1
+SIR755 (512016): 1
+SIR762 (522812): 1
+SIR763 (523631): 1
+SIR764 (523633): 1
+SIR769 (530117): 1
+SIR776 (532101): 1
+SIR777 (532103): 1
+SIR778 (532524): 1
+SIR779 (533461): 1
+SIR780 (533603): 1
+SIR788 (540658): 1
+SIR788.1 (571516): 1
+SIR788.2 (571517): 1
+SIR790 (535613): 1
+SIR792.1 (588703): 1
+SIR792.2 (575019): 1
+SIR792.3 (599743): 1
+SIR793 (539714): 2
+SIR795 (542389): 1
+SIR796 (542390): 1
+SIR797 (542352): 1
+SIR798 (542353): 1
+SIR799 (542657): 1
+SIR800 (542658): 1
+SIR801 (542404): 1
+SIR804 (543040): 1
+SIR808 (546163): 1
+SIR809 (547147): 1
+SIR812 (552374): 1
+SIR814 (552529): 1
+SIR815 (552698): 1
+SIR816 (558476): 1
+SIR817 (558725): 1
+SIR820 (559528): 1
+SIR823 (568088): 1
+SIR824 (568618): 1
+SIR826 (569613): 1
+SIR827 (574812): 1
+SIR829 (571525): 1
+SIR833 (576061): 1
+SIR835 (577410): 1
+SIR836 (577740): 1
+SIR837 (577953): 1
+SIR838 (577954): 1
+SIR839 (577956): 1
+SIR846 (583109): 1
+SIR854 (588184): 1
+SIR855 (588185): 1
+SIR859 (594065): 1
+SIR862 (598597): 1
+SIR863 (598785): 1
+SIR864 (603581): 1
+SIR875 (606002): 1
+SIR881 (608898): 1
+SIR882 (609072): 1
+SIR891 (616362): 1
+SIR892 (617914): 1
+SIR893 (617952): 1
+SIR895 (620619): 1
+SIR898 (621266): 1
+SIR901 (627232): 1
+SIR905 (628138): 1
+SPC Governing Documents (20140): 1
+SPP MOPC Revision Request Process (472460): 1
+SPP OATT Business Practices (472252): 1
+SPP Planning Criteria (468004): 2
+SPP Planning Criteria Archives (384943): 10
+SPP Strategic Plan (20497): 1
+SPP Transmission Expansion Plan (534352): 8
+Tariff Studies (18372): 3
+Technical Papers (548559): 4
+TPL-001-5- West (576191): 2
+TPL-007-4- West (576190): 1
+TPL-008- East (574449): 1
+TPL-008- West (576192): 1
+Transmission Planning (18371): 4
+TWG Governing Documents (19383): 1
+TWG Meeting Materials (18447): 47
+TWG Reference Documents (18492): 3
+TWG RR534 Focus Group (504434): 7
+UFLS Documents (19615): 4
+UVLS Documents (124923): 2
+Winter Storms (467511): 1
+Working Group RR MOPC Schedules (20986): 7
+
+DUPLICATE URLS
+--------------------------------------------------

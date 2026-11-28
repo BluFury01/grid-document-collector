@@ -1,0 +1,52 @@
+GRID DOCUMENT COLLECTOR
+PORTFOLIO QA SUMMARY
+Generated: 28 November 2026
+
+DISCOVERY
+---------
+SPP configured source folders: 50
+SPP eligible documents discovered: 1,484
+SPP unique document URLs: 1,484
+
+PJM committees: 2 (TEAC and MRC)
+PJM collection period: 2025
+PJM unique documents discovered: 844
+
+COLLECTION
+----------
+SPP metadata records: 579
+PJM metadata records: 20
+Combined metadata records: 599
+Database fields: 17
+
+VALIDATION
+----------
+Verification method: File existence, file size and SHA-256 comparison
+
+Records checked: 599
+Passed: 599
+Failed: 0
+Missing files: 0
+File size mismatches: 0
+SHA-256 mismatches: 0
+
+ADDITIONAL FEATURES
+-------------------
+Recursive SPP folder discovery
+PJM historical meeting-material retrieval
+ZIP archive retention and extraction
+Duplicate detection
+Version-aware file handling
+HTTP ETag and Last-Modified tracking where supplied
+Combined CSV metadata database
+
+SCOPE NOTE
+----------
+This is an independent portfolio demonstration using publicly
+accessible SPP and PJM materials.
+
+Discovery covers the configured source scope. Downloads represent
+a sample collection, not a complete historical backfill.
+
+SPP metadata includes source documents and extracted ZIP members.
+The 599 records are metadata entries, not 599 independent downloads.
